@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Search, MapPin, ShoppingBag, Clock3, ChevronDown, Plus, Minus, X, ArrowRight, Bike, ShieldCheck, Sparkles, CheckCircle2, PackageCheck, Trash2, UserRound } from 'lucide-react'
-import { categories, products } from '@quick-commerce/shared/catalog.js'
+import { categories, products } from './data/catalog'
 import CartSummaryCard from './components/CartSummaryCard'
 import SignInModal from './components/SignInModal'
 import LocationModal from './components/LocationModal'
